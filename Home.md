@@ -3,7 +3,7 @@
 ## This project is announced as a small project for EPAM Android Training in 2016
 
 ### Main goals of project are:
-* ### create small but expandable application for viewing restaurant's menu
+### * ### create small but expandable application for viewing restaurant's menu
 * ### give user such features as rating and commenting dishes
 * ### give user an opportunity to configure an application to itself
 * ### create and deploy simple backend for returning needed information, so application can be partly independent from inner data
